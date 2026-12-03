@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | h-nu</title>
+<meta name="description" content="Contact Eric Mottay at h-nu.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><img src="images/logo.png" alt=""><span><span class="brand-name">h-nu</span><span class="brand-tag">A passion for photons</span></span></a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main data-page="contact"></main>
+<template id="contact-form">
+<form class="contact-form" action="contact.php" method="post">
+  <label>Name<input type="text" name="name" autocomplete="name" required></label>
+  <label>Email<input type="email" name="email" autocomplete="email" required></label>
+  <label>Subject<input type="text" name="subject" required></label>
+  <label>Message<textarea name="message" required></textarea></label>
+  <div class="trap" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <button type="submit">Send</button>
+</form>
+</template>
+<script src="marked.min.js"></script>
+<script src="render.js"></script>
+</body>
+</html>
