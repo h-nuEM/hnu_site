@@ -8,7 +8,9 @@ I am a laser engineer and a co-founder of Amplitude, where I spent twenty years 
 
 ### Self-optimized laser processing
 
-Automatic and simultaneous optimization of ablation depth, surface roughness and processing time using a custom Bayesian optimization algorithm.
+Automatic and simultaneous optimization of ablation depth, surface roughness and processing time using a custom Bayesian optimization algorithm. The process is material independent and finds optimized targets in a few iterations only
+
+![Laser workstation used for the self-optimization experiments](images/laser-workstation.png)
 
 ![Three plots of depth, roughness and machining time over successive trials](images/machining-time.png)
 *Two settings reached the 20 µm target with a roughness near 0.2 µm. The second one machines 2.5 times faster.*
