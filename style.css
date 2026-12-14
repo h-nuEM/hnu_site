@@ -34,10 +34,11 @@ nav { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1.6rem; font-s
 .projects { background:#e8eef6; color:#152d47; box-shadow:0 0 0 100vmax #e8eef6; clip-path:inset(0 -100vmax); padding-block:clamp(2.5rem,5vw,5rem) }
 .projects article { border-top:1px solid #c3d0de; padding-block:clamp(2rem,4vw,3.8rem); display:grid; grid-template-columns:1.2fr 1fr; gap:5%; align-items:start }
 .projects h3 { margin:0; max-width:22ch; font-size:clamp(1.45rem,2.1vw,2.1rem); line-height:1.1; letter-spacing:-.03em; text-wrap:balance }
-.projects a { color:#164e78 }
-/* The submitted paper has no link, so it renders as a paragraph. */
+/* Use *title* for a submitted paper until it has a link. */
 .projects footer,
-#self-optimized-laser-processing > div > p + p { font-size:.86rem }
+.projects article > div > p:has(> em:only-child) { font-size:.86rem }
+.projects a,
+.projects article > div > p > em:only-child { color:#164e78; font-style:normal; text-decoration:underline; text-underline-offset:.2em }
 .projects figure { min-width:0 }
 .projects img { max-width:100%; max-height:460px; display:block; margin:auto; border-radius:12px }
 /* Charts and diagrams (.png) blend into the band; photos keep their own background. */

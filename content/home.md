@@ -10,7 +10,7 @@ I am a laser engineer and a co-founder of Amplitude, where I spent twenty years 
 
 Automatic and simultaneous optimization of ablation depth, surface roughness and processing time using a custom Bayesian optimization algorithm. The process is material independent and finds optimized targets in a few iterations only
 
-Closed-loop control of ablation depth and surface roughness by Bayesian optimization with inline confocal metrology · Journal of Laser Applications, submitted
+*Closed-loop control of ablation depth and surface roughness by Bayesian optimization with inline confocal metrology* · Journal of Laser Applications, submitted
 
 ![Laser workstation used for the self-optimization experiments](images/laser-workstation.webp)
 
